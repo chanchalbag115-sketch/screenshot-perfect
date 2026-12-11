@@ -28,3 +28,9 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Application architecture
+
+- Keep the six HR areas as TanStack file routes inside the shared `AppShell`; the sidebar and top bar must stay consistent across every page.
+- Keep this UI-only dashboard's sample records and interactions in the shared HR React context; add Lovable Cloud only when persistence or authentication is requested.
+<!-- SERVICE DIAL:END -->
